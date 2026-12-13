@@ -1,14 +1,13 @@
 {
   "name": "m97-app-monitoring-checker",
   "displayName": "App Monitoring Checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Check a live app for monitoring gaps: detect, diagnose, recover, with evidence and a fix draft.",
   "author": {
     "name": "Mustafa Morkas"
   },
   "license": "MIT",
-  "icon": "./.claude-plugin/icon.png",
-  "homepage": "https://github.com/mmsample97/app-monitoring-checker",
+    "homepage": "https://github.com/mmsample97/app-monitoring-checker",
   "repository": "https://github.com/mmsample97/app-monitoring-checker",
   "documentationUrl": "https://github.com/mmsample97/app-monitoring-checker",
   "keywords": [
