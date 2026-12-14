@@ -48,7 +48,6 @@ This plugin is instructions only. It collects no data, stores no data, and sends
 This free plugin gives the full monitoring check. A separate paid version adds a ready monitoring fix kit with templates, checklists, and a group by group fix guide:
 
 - Agensi: https://www.agensi.io/skills/app-monitoring-checker
-- PromptBase: https://promptbase.com/skill/appmonitoringchecker
 
 ## License
 
